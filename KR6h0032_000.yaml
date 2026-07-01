@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6h0032/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 僧伽吒經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T13/T13n0423.xml
+    old_id: T13n0423
+hash: sha256:fac071aaf6523479d454d20601f262648536750b5afc8f996730709939d2a2ea

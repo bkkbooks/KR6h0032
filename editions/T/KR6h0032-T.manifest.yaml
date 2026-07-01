@@ -1,0 +1,74 @@
+canonical_identifier: bkk:krp/KR6h0032/T/v1
+canonical_location: https://kanripo.org/bkk/KR6h0032/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 僧伽吒經
+  identifiers:
+    krp: KR6h0032
+    cbeta: T13n0423
+    cbeta_old_id: T13n0423
+    authorityid: CA0002759
+    json_key: T0423
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T13/T13n0423.xml
+    old_id: T13n0423
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6h0032_000-T.yaml, hash: 'sha256:fac071aaf6523479d454d20601f262648536750b5afc8f996730709939d2a2ea'}
+  - {seq: 1, filename: KR6h0032_001-T.yaml, hash: 'sha256:4b0d55f29bb68ff6a21e7db689c6b240cb8a1d61b2902871f7b735eb92c5dba3'}
+  - {seq: 2, filename: KR6h0032_002-T.yaml, hash: 'sha256:71f56d45f68f0f05f07bdea5176366751cccaaff9590dedfbaf6bbe9c698b467'}
+  - {seq: 3, filename: KR6h0032_003-T.yaml, hash: 'sha256:a6d1e4848593ae33f03ef2acb3aaa8e1d96726389c956f30e10212ff46d2a716'}
+  - {seq: 4, filename: KR6h0032_004-T.yaml, hash: 'sha256:34497a81282471104d81b3941bc52ca6787c07fa9779d62b6c3de077f89097f4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6h0032_000-T.markers.yaml, hash: 'sha256:1607913c11d6e83c4d563f50bff574c8773d44e2dce9fef3fcbd2019f629dd10'}
+  - {seq: 1, role: markers, filename: assets/KR6h0032_001-T.markers.yaml, hash: 'sha256:5f7dab3c93e36f455fbda046a93b38f8455c50af1975032178545df523f38888'}
+  - {seq: 2, role: markers, filename: assets/KR6h0032_002-T.markers.yaml, hash: 'sha256:cf29824298925fb2cc8256ff35ed174a045032c45b52b8c04eec3354a04ed6a3'}
+  - {seq: 3, role: markers, filename: assets/KR6h0032_003-T.markers.yaml, hash: 'sha256:76bbf5061424fdcec69ba2aef30a167b7289c41df219275e62d16f1a00a5ae7f'}
+  - {seq: 4, role: markers, filename: assets/KR6h0032_004-T.markers.yaml, hash: 'sha256:7fc987422879b06bfa37073930087d8ec4ac24437c28b4cdf501c734f70dfb25'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6h0032_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6713
+  label: 僧伽吒經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6h0032_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 6719
+  label: 僧伽吒經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6h0032_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4578
+  label: 僧伽吒經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6h0032_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 5149
+  label: 僧伽吒經卷第四
+  type: juan
+  level: 1
+hash: sha256:8435d964046ddbba6b8806b633dcfa8b74841fadc059924f75b174533009a8d6
